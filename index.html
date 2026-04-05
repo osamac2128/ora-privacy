@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ora – Privacy Policy</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0a0a0f;
+      color: #e0e0e0;
+      line-height: 1.7;
+      padding: 40px 20px;
+    }
+    .container { max-width: 740px; margin: 0 auto; }
+    header { margin-bottom: 48px; }
+    header h1 { color: #00e5ff; font-size: 2rem; font-weight: 700; }
+    header p  { color: #888; margin-top: 6px; font-size: 0.9rem; }
+    h2 {
+      color: #00e5ff;
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin: 36px 0 10px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid #1a1a2e;
+    }
+    p  { margin-bottom: 14px; color: #ccc; }
+    ul { margin: 8px 0 14px 20px; color: #ccc; }
+    li { margin-bottom: 6px; }
+    .badge {
+      display: inline-block;
+      background: #1a1a2e;
+      color: #00e5ff;
+      font-size: 0.78rem;
+      padding: 2px 10px;
+      border-radius: 20px;
+      margin-right: 6px;
+    }
+    .contact a { color: #00e5ff; }
+    footer { margin-top: 60px; color: #444; font-size: 0.82rem; }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <h1>Ora — Privacy Policy</h1>
+    <p>Effective date: April 5, 2026 &nbsp;·&nbsp; Last updated: April 5, 2026</p>
+  </header>
+
+  <p>
+    Ora is an on-device AI assistant for Android built by Osama Chaudhry ("we", "us", or "our").
+    This policy explains how Ora handles your information. The short version:
+    <strong>everything stays on your device.</strong>
+  </p>
+
+  <h2>1. Information We Do Not Collect</h2>
+  <p>Ora does not collect, store, or transmit any personal information to external servers.
+     We have no backend infrastructure, no analytics SDK, and no user accounts.
+     Your conversations, contacts, messages, calendar events, and any other data
+     accessed by the app never leave your device.</p>
+
+  <h2>2. Permissions and How They Are Used</h2>
+  <p>Ora requests certain Android permissions solely to carry out tasks you ask the AI to perform.
+     Each permission is used only within the app and only when you initiate an action.</p>
+  <ul>
+    <li><span class="badge">READ_CONTACTS / WRITE_CONTACTS</span>
+        Look up or save contacts when you ask Ora to find a person or add a new contact.</li>
+    <li><span class="badge">READ_SMS / SEND_SMS</span>
+        Read recent messages or send a text only when you explicitly instruct Ora to do so.</li>
+    <li><span class="badge">READ_CALENDAR / WRITE_CALENDAR</span>
+        Retrieve or create calendar events on your request.</li>
+    <li><span class="badge">READ_CALL_LOG</span>
+        Access recent calls when you ask Ora about call history.</li>
+    <li><span class="badge">POST_NOTIFICATIONS</span>
+        Display replies and status updates from the Ora background service.</li>
+    <li><span class="badge">BIND_NOTIFICATION_LISTENER_SERVICE</span>
+        Allow Ora to read incoming notifications if you grant Notification Access,
+        so it can summarise or act on alerts you receive.</li>
+    <li><span class="badge">INTERNET</span>
+        Perform web searches or fetch pages when you ask Ora to look something up online.
+        No personal data is included in these requests.</li>
+    <li><span class="badge">FOREGROUND_SERVICE / RECEIVE_BOOT_COMPLETED</span>
+        Keep Ora available in the background and restart the service after a reboot,
+        if you enable that option.</li>
+  </ul>
+
+  <h2>3. On-Device AI Model</h2>
+  <p>
+    Ora runs a large language model (Google Gemma 4) entirely on your device using
+    Google's LiteRT runtime. Your prompts and the model's responses are processed
+    locally in RAM and are never sent to any server. The model file itself is
+    downloaded once from Hugging Face over HTTPS and stored in your app's
+    private storage.
+  </p>
+
+  <h2>4. Local Storage</h2>
+  <p>
+    Conversation history is stored in an encrypted SQLite database (SQLCipher)
+    on your device. The encryption key is protected by the Android Keystore and
+    cannot be extracted. No other app can access this data, and it is deleted
+    when you uninstall Ora.
+  </p>
+
+  <h2>5. Third-Party Services</h2>
+  <p>
+    Ora does not integrate any third-party analytics, advertising, or crash-reporting
+    SDKs. The only outbound network requests the app makes are:
+  </p>
+  <ul>
+    <li>Web searches and page fetches that <em>you</em> explicitly request through the AI.</li>
+    <li>The one-time model download from Hugging Face (huggingface.co).</li>
+  </ul>
+  <p>These requests do not include any identifying information about you.</p>
+
+  <h2>6. Children's Privacy</h2>
+  <p>
+    Ora is not directed at children under 13. We do not knowingly collect
+    information from children. If you believe a child has provided information
+    through the app, please contact us and we will take appropriate steps.
+  </p>
+
+  <h2>7. Changes to This Policy</h2>
+  <p>
+    We may update this policy when the app's features change. Updates will be
+    reflected by a new "Last updated" date above. Continued use of the app after
+    an update constitutes acceptance of the revised policy.
+  </p>
+
+  <h2>8. Contact</h2>
+  <p class="contact">
+    Questions about this policy? Reach us at
+    <a href="mailto:privacy@oraai.io">privacy@oraai.io</a>
+    or open an issue on our public repository.
+  </p>
+
+  <footer>
+    <p>© 2026 Osama Chaudhry. Ora is open-source software licensed under the Apache 2.0 License.</p>
+  </footer>
+
+</div>
+</body>
+</html>
